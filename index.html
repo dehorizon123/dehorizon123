@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Horizon - Beschermd Wonen voor Jongvolwassenen</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="sunrise-container">
+        <div class="sunrise"></div>
+    </div>
+    <header>
+        <div class="logo">
+            <svg width="100" height="100" viewBox="0 0 100 100">
+                <!-- Main sun circle -->
+                <circle cx="50" cy="50" r="25" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                
+                <!-- Sun rays -->
+                <g stroke="#FFA500" stroke-width="3" stroke-linecap="round">
+                    <!-- Long rays -->
+                    <line x1="50" y1="10" x2="50" y2="20"/>
+                    <line x1="50" y1="80" x2="50" y2="90"/>
+                    <line x1="10" y1="50" x2="20" y2="50"/>
+                    <line x1="80" y1="50" x2="90" y2="50"/>
+                    
+                    <!-- Diagonal rays -->
+                    <line x1="21.7" y1="21.7" x2="28.3" y2="28.3"/>
+                    <line x1="71.7" y1="28.3" x2="78.3" y2="21.7"/>
+                    <line x1="21.7" y1="78.3" x2="28.3" y2="71.7"/>
+                    <line x1="71.7" y1="71.7" x2="78.3" y2="78.3"/>
+                    
+                    <!-- Medium rays -->
+                    <line x1="35.4" y1="14.6" x2="39.6" y2="21.0"/>
+                    <line x1="60.4" y1="21.0" x2="64.6" y2="14.6"/>
+                    <line x1="14.6" y1="35.4" x2="21.0" y2="39.6"/>
+                    <line x1="79.0" y1="39.6" x2="85.4" y2="35.4"/>
+                    <line x1="14.6" y1="64.6" x2="21.0" y2="60.4"/>
+                    <line x1="79.0" y1="60.4" x2="85.4" y2="64.6"/>
+                    <line x1="35.4" y1="85.4" x2="39.6" y2="79.0"/>
+                    <line x1="60.4" y1="79.0" x2="64.6" y2="85.4"/>
+                </g>
+                
+                <!-- Inner glow circle -->
+                <circle cx="50" cy="50" r="20" fill="none" stroke="#FFFF99" stroke-width="1" opacity="0.7"/>
+                
+                <!-- Sun face (optional - simple smile) -->
+                <circle cx="43" cy="43" r="2" fill="#FFA500"/>
+                <circle cx="57" cy="43" r="2" fill="#FFA500"/>
+                <path d="M42 58 Q50 65 58 58" stroke="#FFA500" stroke-width="2" fill="none"/>
+            </svg>
+        </div>
+        <h1>🌞 De Horizon – Beschermd Wonen voor Jongvolwassenen</h1>
+        <p class="slogan">"Een nieuwe start aan jouw horizon."</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inleiding">Inleiding</a></li>
+            <li><a href="#doelgroep-omschrijving">Doelgroepomschrijving</a></li>
+            <li><a href="#visie-doelstellingen">Visie en doelstellingen</a></li>
+            <li><a href="#beschrijving-voorziening">Beschrijving voorziening</a></li>
+            <li><a href="#methodiek">Methodiek</a></li>
+            <li><a href="#personeel-functieprofiel">Personeel & functieprofiel</a></li>
+            <li><a href="#regels-instelling">Regels instelling</a></li>
+            <li><a href="#vorm-wonen">Vorm van wonen</a></li>
+            <li><a href="#begeleiding-detail">Begeleiding</a></li>
+            <li><a href="#plattegrond">Plattegrond</a></li>
+            <li><a href="#creativiteit-layout">Creativiteit & lay-out</a></li>
+            <li><a href="#eindresultaat">Eindresultaat</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inleiding" class="text-block">
+            <h2>📘 Inleiding</h2>
+            <p>Voor deze opdracht heb ik gekozen voor de doelgroep jongvolwassenen met een lichte verstandelijke beperking (LVB) en verslavingsproblematiek. Ik heb voor deze doelgroep gekozen omdat ik het belangrijk vind dat jonge mensen met een moeilijke start niet buiten de maatschappij vallen. Vaak hebben zij weinig structuur, een klein netwerk en problemen met impulscontrole. De combinatie van een LVB en een verslaving maakt het lastig om zelfstandig te wonen. Met De Horizon wil ik een veilige plek bieden waar jongeren tijdelijk kunnen wonen, leren omgaan met verantwoordelijkheden, en toewerken naar zelfstandigheid en herstel.</p>
+        </section>
+
+        <section id="doelgroep-omschrijving" class="text-block">
+            <h2>👥 Doelgroepomschrijving</h2>
+            <h3>Wie is de doelgroep?</h3>
+            <p>Jongeren tussen de 18 en 27 jaar met een LVB (IQ tussen 50 en 70) in combinatie met verslavingsproblematiek (zoals alcohol, cannabis of drugs).</p>
+            <h3>Kenmerken:</h3>
+            <ul>
+                <li>Moeite met plannen, overzicht houden en impulsen beheersen</li>
+                <li>Vaak een verleden met jeugdzorg of justitie</li>
+                <li>Beperkt sociaal netwerk of negatieve invloeden in hun omgeving</li>
+                <li>Weinig dagstructuur</li>
+            </ul>
+            <h3>Begeleidingsbehoeften:</h3>
+            <ul>
+                <li>Duidelijke regels en voorspelbaarheid</li>
+                <li>Persoonlijke begeleiding gericht op zelfredzaamheid</li>
+                <li>Ondersteuning bij verslavingsgedrag (motivatie & gedragsverandering)</li>
+                <li>Leren omgaan met geld, huishouden en sociale contacten</li>
+            </ul>
+        </section>
+
+        <section id="visie-doelstellingen" class="text-block">
+            <h2>💡 Visie en doelstellingen</h2>
+            <h3>Visie:</h3>
+            <p>De Horizon gelooft dat iedereen een tweede kans verdient, ongeacht het verleden. Onze begeleiding is gericht op groei, herstel en zelfstandigheid binnen een veilige omgeving.</p>
+            <h3>Speerpunten:</h3>
+            <ul>
+                <li>Herstelgericht werken: wij kijken naar mogelijkheden, niet naar beperkingen.</li>
+                <li>Structuur & veiligheid: voorspelbaarheid geeft rust en ruimte voor verandering.</li>
+                <li>Persoonlijke ontwikkeling: leren door doen, met begeleiding op maat.</li>
+            </ul>
+            <h3>Doelen:</h3>
+            <ul>
+                <li>Jongeren leren zelfstandig wonen en verantwoordelijkheid nemen voor hun leven.</li>
+                <li>Verslavingsgedrag verminderen en werken aan een gezonde leefstijl.</li>
+            </ul>
+        </section>
+
+        <section id="beschrijving-voorziening" class="text-block">
+            <h2>🏡 Beschrijving van de voorziening</h2>
+            <p><strong>Type voorziening:</strong> Beschermd wonen (semi-intramuraal). Locatie: Een woonhuis in een rustige woonwijk met 8 kamers. Aantal bewoners: 8 cliënten, verdeeld in twee groepen van 4. Begeleiding: 24-uurs aanwezigheid van begeleiders.</p>
+            <h3>Ruimtes:</h3>
+            <ul>
+                <li>Gezamenlijke woonkamer</li>
+                <li>Keuken</li>
+                <li>Activiteitenruimte</li>
+                <li>Kantoor voor personeel</li>
+                <li>8 slaapkamers</li>
+                <li>2 badkamers, 2 toiletten</li>
+                <li>Tuin met rookplek en fietsenstalling</li>
+            </ul>
+            <p><strong>Doel:</strong> Tijdelijk verblijf (gemiddeld 1 tot 2 jaar) met als einddoel doorstroming naar zelfstandigheid of begeleid zelfstandig wonen.</p>
+        </section>
+
+        <section id="methodiek" class="text-block">
+            <h2>🧩 Methodiek</h2>
+            <p><strong>Gekozen methodiek:</strong> MOTIVERENDE GESPREKSVOERING (MGV) gecombineerd met Competentiegericht werken.</p>
+            <h3>Waarom deze methodiek:</h3>
+            <ul>
+                <li>MGV helpt bij gedragsverandering door cliënten zelf te laten nadenken over hun motivatie.</li>
+                <li>Competentiegericht werken sluit aan bij mensen met een LVB, omdat het uitgaat van wat iemand kan in plaats van wat niet lukt. Zo ontstaat een positieve benadering die realistisch en haalbaar is.</li>
+            </ul>
+        </section>
+
+        <section id="personeel-functieprofiel" class="text-block">
+            <h2>👩‍⚕️ Personeel & functieprofiel</h2>
+            <h3>Benodigde disciplines:</h3>
+            <ul>
+                <li>Persoonlijk begeleiders</li>
+                <li>Verslavingsdeskundige (ambulant)</li>
+                <li>Psycholoog</li>
+                <li>Nachtwacht</li>
+                <li>Activiteitenbegeleider</li>
+            </ul>
+            <h3>Functieprofiel: Persoonlijk Begeleider Specifieke Doelgroepen</h3>
+            <ul>
+                <li>Coördineert de zorg rondom 2 à 3 cliënten</li>
+                <li>Stelt begeleidingsplannen op</li>
+                <li>Werkt volgens methodiek van motiverende gespreksvoering</li>
+                <li>Rapporteert voortgang</li>
+                <li>Stimuleert zelfredzaamheid en sociale vaardigheden</li>
+            </ul>
+            <h3>Opleiding & vaardigheden:</h3>
+            <ul>
+                <li>MBO niveau 4 Zorg & Welzijn</li>
+                <li>Communicatief sterk</li>
+                <li>Empathisch en consequent</li>
+                <li>Ervaring met LVB en verslaving</li>
+            </ul>
+        </section>
+
+        <section id="regels-instelling" class="text-block">
+            <h2>📜 Regels binnen de instelling</h2>
+            <h3>Voor cliënten:</h3>
+            <ul>
+                <li>Geen gebruik van middelen in huis</li>
+                <li>Respect voor elkaar en personeel</li>
+                <li>Deelname aan huishoudelijke taken</li>
+                <li>Avondklok: 22.00 uur</li>
+                <li>Verplicht deelnemen aan wekelijkse begeleidingsgesprekken</li>
+            </ul>
+            <h3>Voor personeel:</h3>
+            <ul>
+                <li>Professionele afstand bewaren</li>
+                <li>Duidelijke communicatie</li>
+                <li>Teamoverleg minimaal 1x per week</li>
+            </ul>
+        </section>
+
+        <section id="vorm-wonen" class="text-block">
+            <h2>🏠 Vorm van wonen</h2>
+            <p><strong>Vorm:</strong> Beschermd wonen (semi-intramuraal). Cliënten wonen in een veilige, begeleide omgeving waar 24 uur per dag ondersteuning aanwezig is. Deze vorm is gekozen omdat de doelgroep nog niet zelfstandig kan functioneren, maar wel vaardigheden kan aanleren voor de toekomst.</p>
+        </section>
+
+        <section id="begeleiding-detail" class="text-block">
+            <h2>🧩 Begeleiding</h2>
+            <h3>Nadruk:</h3>
+            <ul>
+                <li>Structuur bieden</li>
+                <li>Stimuleren van zelfstandigheid</li>
+                <li>Ondersteuning bij verslavingsgedrag</li>
+            </ul>
+            <p><strong>Begeleidingsstijl:</strong> Coachend en motiverend. Begeleiders helpen bewoners zelf oplossingen te vinden in plaats van alles over te nemen.</p>
+            <p><strong>Argumentatie:</strong> Deze stijl bevordert eigen verantwoordelijkheid en voorkomt afhankelijkheid.</p>
+        </section>
+
+        <section id="plattegrond" class="text-block">
+            <h2>🗺️ Plattegrond (beschrijving)</h2>
+            <h3>Begane grond:</h3>
+            <ul>
+                <li>Entree met hal</li>
+                <li>Gezamenlijke woonkamer met open keuken</li>
+                <li>Kantoorruimte voor personeel</li>
+                <li>Badkamer & toilet</li>
+                <li>Activiteitenruimte</li>
+            </ul>
+            <h3>Eerste verdieping:</h3>
+            <ul>
+                <li>8 slaapkamers</li>
+                <li>Gezamenlijke badkamer & toilet</li>
+                <li>Wasruimte</li>
+            </ul>
+            <p><strong>Inrichting:</strong> Eenvoudig, huiselijk en overzichtelijk — veel natuurlijke kleuren en pictogrammen (handig bij LVB).</p>
+        </section>
+
+        <section id="creativiteit-layout" class="text-block">
+            <h2>🎨 Creativiteit & lay-out</h2>
+            <p>De Horizon heeft een warme, rustige uitstraling met als slogan: "Een nieuwe start aan jouw horizon." Het logo bestaat uit een opkomende zon boven water, symbool voor hoop en groei. Kleuren: zacht oranje en blauw, voor rust en positiviteit.</p>
+        </section>
+
+        <section id="eindresultaat" class="text-block">
+            <h2>✅ Eindresultaat</h2>
+            <p>Een fictieve woonvoorziening waar jongvolwassenen met een LVB en verslavingsproblematiek leren om stap voor stap zelfstandig te leven in een veilige, motiverende omgeving.</p>
+        </section>
+
+        <section id="contact" class="text-block">
+            <h2>📞 Contact</h2>
+            <p><strong>📍 Locatie:</strong> Horizonstraat 12, 1934 AB Eindhoven</p>
+            <p><strong>📧 Email:</strong> info@dehorizonopvang.nl</p>
+            <p><strong>📞 Telefoon:</strong> 040 – 123 45 67</p>
+            <p><strong>Openingstijden:</strong> Maandag t/m vrijdag: 08.00 – 22.00, Weekend: begeleiding aanwezig, kantoor gesloten.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 De Horizon. Alle rechten voorbehouden.</p>
+    </footer>
+</body>
+</html>

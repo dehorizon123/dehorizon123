@@ -1,0 +1,511 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #87CEEB 0%, #FFD700 100%);
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    color: #FFA500; /* Soft orange */
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #87CEEB; /* Light blue */
+    padding-bottom: 0.5rem;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #FFD700;
+    transition: width 0.5s ease;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+p, li {
+    margin-bottom: 1rem;
+}
+
+ul {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #87CEEB 0%, #FFA500 100%);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    margin-bottom: 1rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.slogan {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    opacity: 0;
+    animation: fadeIn 2s ease-in-out 1s forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* Navigation */
+nav {
+    background: linear-gradient(135deg, rgba(255, 165, 0, 0.95) 0%, rgba(255, 215, 0, 0.9) 100%);
+    padding: 0.8rem 1rem;
+    backdrop-filter: blur(15px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    white-space: nowrap;
+}
+
+nav a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+}
+
+nav a:hover::before {
+    left: 100%;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+nav a.active {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Main content */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.text-block {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(135, 206, 235, 0.1) 100%);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.text-block::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transition: left 0.5s;
+}
+
+.text-block:hover::before {
+    left: 100%;
+}
+
+.text-block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-color: #FFA500;
+}
+
+.text-block:hover h2::after {
+    width: 100%;
+}
+
+.text-block h2 {
+    color: #FFA500;
+    margin-bottom: 1rem;
+}
+
+.text-block p, .text-block li {
+    transition: color 0.3s ease;
+}
+
+.text-block:hover p, .text-block:hover li {
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #333 0%, #555 100%);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        padding: 0.6rem;
+    }
+
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 0.3rem;
+    }
+
+    nav a {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding: 1rem;
+        margin: 1rem;
+    }
+
+    .text-block {
+        padding: 1rem;
+    }
+
+    .sunrise {
+        width: 100px;
+        height: 100px;
+        right: 10%;
+    }
+
+    .sunrise::before {
+        width: 60px;
+        height: 60px;
+    }
+
+    .sunrise::after {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    nav {
+        padding: 0.5rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 0.2rem;
+    }
+
+    nav a {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.75rem;
+        border-radius: 20px;
+    }
+
+    .text-block {
+        padding: 0.5rem;
+    }
+
+    .sunrise {
+        width: 80px;
+        height: 80px;
+        right: 5%;
+        bottom: 120px;
+    }
+
+    .sunrise::before {
+        width: 50px;
+        height: 50px;
+    }
+
+    .sunrise::after {
+        width: 80px;
+        height: 80px;
+    }
+
+    .sunrise-container::after {
+        width: 80px;
+        height: 40px;
+        right: 5%;
+    }
+}
+
+/* Logo SVG styling */
+.logo svg {
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.2));
+    transition: transform 0.3s ease;
+}
+
+.logo svg:hover {
+    transform: scale(1.1);
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Highlight active section in nav (optional, can be enhanced with JS) */
+nav a:active,
+nav a:focus {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Sunrise animation container */
+.sunrise-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+/* Water effect at bottom */
+.sunrise-container::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(180deg,
+        transparent 0%,
+        rgba(135, 206, 235, 0.3) 30%,
+        rgba(135, 206, 235, 0.6) 70%,
+        rgba(30, 144, 255, 0.8) 100%);
+    animation: waterRipple 4s ease-in-out infinite;
+}
+
+@keyframes waterRipple {
+    0%, 100% {
+        transform: scaleY(1);
+        opacity: 0.6;
+    }
+    50% {
+        transform: scaleY(1.1);
+        opacity: 0.8;
+    }
+}
+
+.sunrise {
+    position: absolute;
+    bottom: 150px;
+    right: 15%;
+    width: 120px;
+    height: 120px;
+    animation: sunriseMovement 12s ease-in-out infinite;
+}
+
+/* Main sun body */
+.sunrise::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(circle,
+        #FFFF99 0%,
+        #FFD700 30%,
+        #FFA500 60%,
+        #FF8C00 80%,
+        rgba(255, 140, 0, 0.3) 100%);
+    border-radius: 50%;
+    box-shadow:
+        0 0 20px #FFD700,
+        0 0 40px #FFA500,
+        0 0 60px rgba(255, 165, 0, 0.5);
+    animation: sunGlow 3s ease-in-out infinite alternate;
+}
+
+/* Sun rays */
+.sunrise::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120px;
+    height: 120px;
+    background:
+        linear-gradient(0deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(45deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(90deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(135deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(180deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(225deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(270deg, transparent 45%, #FFD700 50%, transparent 55%),
+        linear-gradient(315deg, transparent 45%, #FFD700 50%, transparent 55%);
+    animation: sunRays 8s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes sunGlow {
+    0% {
+        box-shadow:
+            0 0 20px #FFD700,
+            0 0 40px #FFA500,
+            0 0 60px rgba(255, 165, 0, 0.5);
+    }
+    100% {
+        box-shadow:
+            0 0 30px #FFD700,
+            0 0 60px #FFA500,
+            0 0 90px rgba(255, 165, 0, 0.7);
+    }
+}
+
+@keyframes sunRays {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes sunriseMovement {
+    0%, 100% {
+        transform: translateY(50px) scale(0.8);
+        opacity: 0.4;
+    }
+    50% {
+        transform: translateY(-100px) scale(1.1);
+        opacity: 1;
+    }
+}
+
+/* Water reflection effect */
+.sunrise-container::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 15%;
+    width: 120px;
+    height: 60px;
+    background: linear-gradient(180deg,
+        rgba(255, 215, 0, 0.3) 0%,
+        rgba(255, 165, 0, 0.2) 50%,
+        transparent 100%);
+    border-radius: 50%;
+    transform: scaleY(0.5);
+    animation: waterReflection 12s ease-in-out infinite;
+    filter: blur(2px);
+}
+
+@keyframes waterReflection {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scaleY(0.3) translateY(20px);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scaleY(0.7) translateY(-20px);
+    }
+}
